@@ -1,0 +1,14 @@
+{
+  "manifestVersion":2,
+  "id":"excalidraw",
+  "name":"Excalidraw",
+  "version":"0.1.0",
+  "description":"Editor local de quadros Excalidraw para o Orca.",
+  "engines":{"orca":">=1.4.248"},
+  "execution":"sandboxed-ui",
+  "pluginApi":1,
+  "contributes":{
+    "customEditors":[{"id":"diagram","title":"Excalidraw","extensions":[".excalidraw"],"entry":"dist/index.html","frame":"isolated","priority":"default"}],
+    "newFiles":[{"id":"quadro","title":"Novo quadro Excalidraw","extension":".excalidraw","template":"templates/quadro.excalidraw"}]
+  }
+}
